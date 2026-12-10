@@ -7,7 +7,7 @@ private class TestPropertyController {
         for (Integer i = 0; i < amount; i++) {
             properties.add(
                 new Property__c(
-                    Name = 'Name ' + i,
+                    Name = 'Test Property ' + i,
                     Price__c = 20000,
                     Beds__c = 3,
                     Baths__c = 3
@@ -33,7 +33,7 @@ private class TestPropertyController {
             Alias = 'standt',
             Email = 'standarduser@testorg.com',
             EmailEncodingKey = 'UTF-8',
-            LastName = 'Testing',
+            LastName = 'Sample User',
             LanguageLocaleKey = 'en_US',
             LocaleSidKey = 'en_US',
             ProfileId = standardUserProfile.Id,

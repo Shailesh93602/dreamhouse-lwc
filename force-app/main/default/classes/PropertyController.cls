@@ -102,11 +102,11 @@ public with sharing class PropertyController {
         }
 
         return [
-            SELECT Id, Title
+            SELECT Id, Title, VersionNumber
             FROM ContentVersion
             WHERE ContentDocumentId IN :contentIds AND IsLatest = TRUE
             WITH USER_MODE
-            ORDER BY CreatedDate
+            ORDER BY CreatedDate DESC
         ];
     }
 }
