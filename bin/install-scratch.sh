@@ -10,7 +10,7 @@ echo "Installing Dreamhouse scratch org ($ORG_ALIAS)"
 echo ""
 
 # Install script
-echo "Cleaning previous scratch org..."
+echo "Deleting the previous scratch org..."
 sf org delete scratch -p -o $ORG_ALIAS &> /dev/null
 echo ""
 

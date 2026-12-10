@@ -170,7 +170,7 @@ Make sure to start from a brand-new environment to avoid conflicts with previous
 
 1. In App Launcher, select the **Dreamhouse** app.
 
-## Note on Sample Data Import
+## About the Sample Data Import
 
 Properties inserted using the Salesforce CLI will appear as listed on TODAY() - 10 days. If you want to have this value randomized, perform the data import from the app Settings tab instead.
 
