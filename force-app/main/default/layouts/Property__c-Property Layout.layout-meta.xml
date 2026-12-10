@@ -97,7 +97,7 @@
             </layoutItems>
             <layoutItems>
                 <behavior>Edit</behavior>
-                <field>Date_Listed__c</field>
+                <field>Listing_Date__c</field>
             </layoutItems>
             <layoutItems>
                 <behavior>Edit</behavior>

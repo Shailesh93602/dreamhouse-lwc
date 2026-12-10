@@ -8,7 +8,7 @@
     "recordTypeInfo": null,
     "systemModstamp": "2020-06-09T07:48:55.000Z",
     "fields": {
-        "Date_Listed__c": {
+        "Listing_Date__c": {
             "displayValue": "30/5/2020",
             "value": "2020-05-30"
         },

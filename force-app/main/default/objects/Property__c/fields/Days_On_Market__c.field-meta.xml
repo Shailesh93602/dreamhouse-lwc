@@ -2,7 +2,7 @@
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Days_On_Market__c</fullName>
     <externalId>false</externalId>
-    <formula>TODAY() - Date_Listed__c</formula>
+    <formula>TODAY() - Listing_Date__c</formula>
     <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
     <label>Days On Market</label>
     <precision>18</precision>

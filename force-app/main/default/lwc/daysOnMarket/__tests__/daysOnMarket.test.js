@@ -8,7 +8,7 @@ import {
     unsubscribe
 } from 'lightning/messageService';
 import PROPERTYSELECTEDMC from '@salesforce/messageChannel/PropertySelected__c';
-import DATE_LISTED_FIELD from '@salesforce/schema/Property__c.Date_Listed__c';
+import DATE_LISTED_FIELD from '@salesforce/schema/Property__c.Listing_Date__c';
 import DAYS_ON_MARKET_FIELD from '@salesforce/schema/Property__c.Days_On_Market__c';
 
 const MAX_DAYS_CHART = 90;

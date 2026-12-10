@@ -98,7 +98,7 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
-        <field>Property__c.Date_Listed__c</field>
+        <field>Property__c.Listing_Date__c</field>
         <readable>true</readable>
     </fieldPermissions>
     <fieldPermissions>

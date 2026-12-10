@@ -340,8 +340,8 @@
                     <name>uiBehavior</name>
                     <value>none</value>
                 </fieldInstanceProperties>
-                <fieldItem>Record.Date_Listed__c</fieldItem>
-                <identifier>RecordDate_Listed__cField</identifier>
+                <fieldItem>Record.Listing_Date__c</fieldItem>
+                <identifier>RecordListing_Date__cField</identifier>
             </fieldInstance>
         </itemInstances>
         <itemInstances>

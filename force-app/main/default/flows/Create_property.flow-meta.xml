@@ -172,7 +172,7 @@
             </value>
         </inputAssignments>
         <inputAssignments>
-            <field>Date_Listed__c</field>
+            <field>Listing_Date__c</field>
             <value>
                 <elementReference>$Flow.CurrentDate</elementReference>
             </value>
